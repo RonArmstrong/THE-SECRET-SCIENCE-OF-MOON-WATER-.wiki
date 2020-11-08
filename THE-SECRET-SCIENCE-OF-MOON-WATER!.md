@@ -1,3 +1,7 @@
+![](https://miro.medium.com/max/613/1*WLbuitD5hn0HJLDxaX_KpQ.png)
+
+By Qesankh Maa Kheperu
+
 Did you know that when NASA sends billion dollar probes to other planets the first thing they look for is water? Where there is water there is life. But let's take this a step further and say where there is water there is power! Most recently NASA’s  Stratospheric Observatory for Infrared Astronomy (SOFIA) has discovered water on the Moon. It was discovered in the Clavius Crater, one of the largest craters visible from Earth. This gives an entirely new meaning to the term “Moon Water” which many in the esoteric occult community have used for hundreds of years. 
 
 It was discovered only recently that water molecules can be programmed or charged through sonic vibrations. Depending on that specific frequency the water, when consumed, will mix with the water in your body and change your core frequency. Since we are made up of 60% water adding to that increases its potency. This is why many ancient cultures did not just drink plain spring water. They knew the secret to magically charging the water which in turn helped the nation to prosper. The very basic way of charging the water was to leave it in a glass under a full moon. However, there are more techniques dating back to ancient Egypt. Many Egyptian stories revolve around the Nile River. So important was the Nile to Kamit that they deified it in the form of the god Hapi. The Nile was life. This respect and importance of water has been lost to us in the modern world. 
