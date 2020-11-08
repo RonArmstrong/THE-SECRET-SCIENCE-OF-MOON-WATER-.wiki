@@ -1,1 +1,1 @@
-Welcome to the NASA-HAS-FOUND-WATER-ON-THE-MOON-MOON-WATER- wiki!
+Welcome to the THE SECRET SCIENCE OF MOON WATER! wiki!
